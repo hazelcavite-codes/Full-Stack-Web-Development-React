@@ -80,3 +80,7 @@ height: 300px;
   left: 0;
   min-height: 300px;
 }
+
+.modal-title {
+  color: white;
+}
